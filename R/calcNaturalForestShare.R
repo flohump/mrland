@@ -9,7 +9,6 @@
 #' roundwood production, mean 2015 to 2019.
 #' @return List of magpie objects with results on country level, weight, unit and description.
 #' @author Florian Humpenoeder
-#' @seealso [calcSelectiveLogging()]
 #' @examples
 #' \dontrun{
 #' calcOutput("NaturalForestShare", round = 3)

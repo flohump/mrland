@@ -24,9 +24,6 @@ roundwood production, mean 2015 to 2019.
 calcOutput("NaturalForestShare", round = 3)
 }
 }
-\seealso{
-[calcSelectiveLogging()]
-}
 \author{
 Florian Humpenoeder
 }

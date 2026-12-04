@@ -11,19 +11,17 @@ List of magpie objects with results on country level, weight, unit and descripti
 }
 \description{
 Selective logging in natural forest by country: log volume extracted per logged ha (`extract`, m3
-per ha) and carbon lost per m3 extracted (`cfac`, tC per m3). Brazil is the only country with values: 15 m3 per
-ha (log volume of the Imazon mill surveys of 1998 and 2004, Lentini et al. 2005, over the logged area of Asner
-et al. 2005) and 1.36 tC per m3 (Pearson et al. 2017, Carbon Balance and Management 12:3, Table 2). Countries
-without a value get 0 and carry no weight. Weight: natural-forest industrial roundwood production
-([calcNaturalForestShare()]), so a country with logging values needs a natural-forest share there.
+per ha) and carbon lost per m3 extracted (`cfac`, tC per m3), for the field sites of Pearson et al. 2014. Brazil:
+15 m3 per ha (log volume of the Imazon mill surveys of 1998 and 2004, Lentini et al. 2005, over the logged area of
+Asner et al. 2005). Republic of Congo and Indonesia: 9 and 34 m3 per ha (Pearson et al. 2014, Environmental
+Research Letters 9:034017, Table 1). Carbon lost per m3: 1.36, 0.99 and 1.49 (Pearson et al. 2017, Carbon
+Balance and Management 12:3, Table 2). Countries without a value get 0 and carry no weight. Weight: FAOSTAT
+industrial roundwood production, mean 2015 to 2019.
 }
 \examples{
 \dontrun{
 calcOutput("SelectiveLogging", round = 2)
 }
-}
-\seealso{
-[calcNaturalForestShare()]
 }
 \author{
 Florian Humpenoeder
