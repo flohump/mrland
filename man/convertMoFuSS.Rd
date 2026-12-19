@@ -13,7 +13,7 @@ convertMoFuSS(x)
 magpie object with all countries
 }
 \description{
-Countries without MoFuSS simulation or without fNRB value get no harvest and no fNRB value.
+Countries without MoFuSS simulation get NA.
 }
 \seealso{
 [madrat::readSource()]

@@ -10,9 +10,9 @@ calcWoodfuelRenewableShare()
 List of magpie objects with results on country level, weight, unit and description.
 }
 \description{
-Renewable share of wood fuel (1 - fNRB) of the decade 2020 to 2030 from the MoFuSS simulations,
-weighted by the MoFuSS wood fuel harvest. Countries without MoFuSS simulation carry no weight; a region without
-any gets 0.
+Renewable share of wood fuel (1 - NRB / harvest) of the decade 2020 to 2030 from the MoFuSS
+simulations, weighted by FAO wood fuel supply of the latest FAO year. Countries without MoFuSS simulation get 0,
+so a regional value is the renewable share of the covered countries times their share of the region's wood fuel.
 }
 \examples{
 \dontrun{

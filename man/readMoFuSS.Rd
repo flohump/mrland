@@ -7,11 +7,11 @@
 readMoFuSS()
 }
 \value{
-magpie object with countries, the decades as years (2030, 2040, 2050) and the variables fNRB and harvest
+magpie object with countries, the decades as years (2030, 2040, 2050) and the variables NRB and harvest
 }
 \description{
-Read the MoFuSS country summary: fraction of non-renewable biomass (fNRB, percent) and wood fuel
-harvest (tonnes), means of the decades 2020 to 2030, 2030 to 2040 and 2040 to 2050.
+Read the MoFuSS country summary: non-renewable biomass (NRB) and wood fuel harvest, totals of the
+decades 2020 to 2030, 2030 to 2040 and 2040 to 2050 in tonnes of air-dried biomass (means of the Monte Carlo runs).
 }
 \examples{
 \dontrun{
